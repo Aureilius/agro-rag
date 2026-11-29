@@ -60,6 +60,8 @@ The project is organized as a monorepo. The `client` directory holds the React S
 4. Set up the ChromaDB vector store with `pnpm setup:chroma`
 5. Start the development server with `pnpm dev`
 
+**Author & Lead Developer:** Oleg Nyupin (B.Sc. Candidate in Information Systems and Technologies, RSAU-MTAA).
+
 ### License
 
 MIT
@@ -143,6 +145,8 @@ ReactベースのフロントエンドとNode.jsバックエンド、そしてPy
 3. `.env.example` を `.env` にコピーし、認証情報を入力する
 4. `pnpm setup:chroma` でChromaDBのベクトルストアをセットアップする
 5. `pnpm dev` で開発サーバーを起動する
+
+**開発者・リードアーキテクト:** Oleg Nyupin（ロシア国立農業大学・チミリャーゼフ農業アカデミー 情報システム・技術専攻）
 
 ### ライセンス
 
